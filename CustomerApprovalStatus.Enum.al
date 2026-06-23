@@ -14,4 +14,8 @@ enum 90100 "Customer Approval Status"
     {
         Caption = 'Released';
     }
+    value(3; Test)
+    {
+        Caption = 'Test';
+    }
 }
